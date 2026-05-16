@@ -1,0 +1,62 @@
+{
+  "$schema": "https://openclaw.dev/schema/agent.json",
+  "providers": {
+    "primary": {
+      "type": "deepseek",
+      "model": "deepseek-chat",
+      "baseURL": "https://api.deepseek.com/v1",
+      "apiKey": "${DEEPSEEK_API_KEY}"
+    }
+  },
+  "agent": {
+    "name": "觅 MIVI · 本地生活 AI 管家",
+    "version": "1.1.0",
+    "description": "基于 OpenClaw 框架的情绪感知本地生活推荐 Agent。通过 IM 原生对话理解用户情绪 / 场景 / 预算，重塑餐饮 + 娱乐 UI 交互。",
+    "owner": "觅 MIVI Team",
+    "license": "MIT"
+  },
+  "skills": [
+    {
+      "slug": "emotion-context-skill",
+      "path": "skills/emotion-context-skill",
+      "description": "用户输入 → emotion 向量"
+    },
+    {
+      "slug": "strategy-weight-skill",
+      "path": "skills/strategy-weight-skill",
+      "description": "emotion → 5 维推荐权重"
+    },
+    {
+      "slug": "matching-plan-skill",
+      "path": "skills/matching-plan-skill",
+      "description": "权重 + 偏好 → 三方案推荐"
+    },
+    {
+      "slug": "concerns-check-skill",
+      "path": "skills/concerns-check-skill",
+      "description": "管家式边界检查（预算/距离/时间/人数 4 类温馨提醒）"
+    },
+    {
+      "slug": "output-format-skill",
+      "path": "skills/output-format-skill",
+      "description": "结构化方案 → 管家自然语言"
+    }
+  ],
+  "data_safety": {
+    "compliance": "符合赛题任务描述第 3 条：不收集真实用户个人信息",
+    "user_preferences_source": "mock_data + user_explicit_input",
+    "storage_policy": "no_server_side_user_storage",
+    "localStorage_policy": "user_opt_in_only_with_one_click_clear"
+  },
+  "channels": {
+    "web": {"enabled": true, "port": 8080},
+    "feishu": {"enabled": false},
+    "qq": {"enabled": false}
+  },
+  "agentskills_spec": "https://agentskills.io/v1",
+  "framework_compatibility": {
+    "openclaw": ">=1.0.0",
+    "claude_skills": "compatible",
+    "agent_skills_standard": "v1.0"
+  }
+}

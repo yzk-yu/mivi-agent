@@ -1,0 +1,1852 @@
+[
+  {
+    "id": "r001",
+    "name": "沙县小吃（楼下店）",
+    "category": "快餐",
+    "price_per_person": 16,
+    "distance_meters": 120,
+    "wait_minutes": 2,
+    "comfort_score": 0.4,
+    "social_score": 0.15,
+    "rating": 4.1,
+    "open_hours": "06:30-22:00",
+    "last_order_hour": 21,
+    "min_persons": 1,
+    "max_persons": 8,
+    "suitable_moods": [
+      "tired",
+      "normal"
+    ],
+    "suitable_periods": [
+      "breakfast",
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "极速",
+      "极便宜",
+      "楼下就是",
+      "适合独食",
+      "管饱"
+    ],
+    "menu": [
+      {
+        "name": "招牌蒸饺",
+        "price": 6,
+        "recommended_for": [
+          "tired",
+          "normal"
+        ],
+        "desc": "皮薄馅足，5分钟出餐"
+      },
+      {
+        "name": "拌面+卤蛋",
+        "price": 8,
+        "recommended_for": [
+          "tired"
+        ],
+        "desc": "简单管饱，不用等"
+      },
+      {
+        "name": "沙县扁肉",
+        "price": 7,
+        "recommended_for": [
+          "normal"
+        ],
+        "desc": "汤清味鲜，暖胃"
+      }
+    ]
+  },
+  {
+    "id": "r002",
+    "name": "兰州正宗牛肉拉面",
+    "category": "面食",
+    "price_per_person": 20,
+    "distance_meters": 200,
+    "wait_minutes": 4,
+    "comfort_score": 0.5,
+    "social_score": 0.2,
+    "rating": 4.3,
+    "open_hours": "06:00-21:30",
+    "last_order_hour": 21,
+    "min_persons": 1,
+    "max_persons": 6,
+    "suitable_moods": [
+      "tired",
+      "normal"
+    ],
+    "suitable_periods": [
+      "breakfast",
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "快速",
+      "便宜",
+      "管饱",
+      "暖胃"
+    ],
+    "menu": [
+      {
+        "name": "大碗牛肉面",
+        "price": 20,
+        "recommended_for": [
+          "tired",
+          "normal"
+        ],
+        "desc": "现拉现煮，汤浓肉厚"
+      },
+      {
+        "name": "毛细+牛肉双份",
+        "price": 26,
+        "recommended_for": [
+          "normal"
+        ],
+        "desc": "加量不加价，管够"
+      },
+      {
+        "name": "牛肉面+凉皮套餐",
+        "price": 28,
+        "recommended_for": [
+          "happy"
+        ],
+        "desc": "一热一凉，口感丰富"
+      }
+    ]
+  },
+  {
+    "id": "r003",
+    "name": "黄焖鸡米饭",
+    "category": "快餐",
+    "price_per_person": 22,
+    "distance_meters": 250,
+    "wait_minutes": 5,
+    "comfort_score": 0.5,
+    "social_score": 0.2,
+    "rating": 4.2,
+    "open_hours": "10:00-21:00",
+    "last_order_hour": 20,
+    "min_persons": 1,
+    "max_persons": 6,
+    "suitable_moods": [
+      "tired",
+      "normal"
+    ],
+    "suitable_periods": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "快速",
+      "便宜",
+      "家常",
+      "适合独食"
+    ],
+    "menu": [
+      {
+        "name": "招牌黄焖鸡（中）",
+        "price": 22,
+        "recommended_for": [
+          "tired",
+          "normal"
+        ],
+        "desc": "鸡肉软烂入味，下饭神器"
+      },
+      {
+        "name": "黄焖鸡+荷包蛋",
+        "price": 26,
+        "recommended_for": [
+          "tired"
+        ],
+        "desc": "补充体力，暖心套餐"
+      },
+      {
+        "name": "辣味黄焖鸡",
+        "price": 24,
+        "recommended_for": [
+          "stressed"
+        ],
+        "desc": "微辣解压，口感更丰富"
+      }
+    ]
+  },
+  {
+    "id": "r004",
+    "name": "楼下粥铺·暖胃小馆",
+    "category": "粥品",
+    "price_per_person": 28,
+    "distance_meters": 150,
+    "wait_minutes": 5,
+    "comfort_score": 0.8,
+    "social_score": 0.3,
+    "rating": 4.6,
+    "open_hours": "07:00-22:00",
+    "last_order_hour": 21,
+    "min_persons": 1,
+    "max_persons": 8,
+    "suitable_moods": [
+      "tired",
+      "stressed",
+      "normal"
+    ],
+    "suitable_periods": [
+      "breakfast",
+      "lunch",
+      "dinner",
+      "late_night"
+    ],
+    "tags": [
+      "清淡",
+      "养胃",
+      "安静",
+      "疲惫必选",
+      "暖心"
+    ],
+    "menu": [
+      {
+        "name": "皮蛋瘦肉粥",
+        "price": 18,
+        "recommended_for": [
+          "tired",
+          "stressed"
+        ],
+        "desc": "最经典的治愈系，顺滑暖胃"
+      },
+      {
+        "name": "艇仔粥",
+        "price": 22,
+        "recommended_for": [
+          "normal"
+        ],
+        "desc": "料足味鲜，粤式精华"
+      },
+      {
+        "name": "南瓜粥+小笼包套餐",
+        "price": 28,
+        "recommended_for": [
+          "tired"
+        ],
+        "desc": "甜咸搭配，清淡又饱腹"
+      }
+    ]
+  },
+  {
+    "id": "r005",
+    "name": "煲仔饭·陈记",
+    "category": "粤菜",
+    "price_per_person": 35,
+    "distance_meters": 350,
+    "wait_minutes": 8,
+    "comfort_score": 0.65,
+    "social_score": 0.35,
+    "rating": 4.5,
+    "open_hours": "11:00-21:30",
+    "last_order_hour": 21,
+    "min_persons": 1,
+    "max_persons": 10,
+    "suitable_moods": [
+      "tired",
+      "normal",
+      "happy"
+    ],
+    "suitable_periods": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "家常",
+      "实惠",
+      "香",
+      "适合独食"
+    ],
+    "menu": [
+      {
+        "name": "腊肠滑鸡煲仔饭",
+        "price": 35,
+        "recommended_for": [
+          "tired",
+          "normal"
+        ],
+        "desc": "锅底焦香，腊味浓郁"
+      },
+      {
+        "name": "排骨煲仔饭",
+        "price": 38,
+        "recommended_for": [
+          "normal"
+        ],
+        "desc": "骨肉软烂，汁水丰富"
+      },
+      {
+        "name": "双拼煲仔饭",
+        "price": 42,
+        "recommended_for": [
+          "happy"
+        ],
+        "desc": "腊肠+排骨双重满足"
+      }
+    ]
+  },
+  {
+    "id": "r006",
+    "name": "麻辣香锅·辣到位",
+    "category": "川菜",
+    "price_per_person": 52,
+    "distance_meters": 600,
+    "wait_minutes": 10,
+    "comfort_score": 0.65,
+    "social_score": 0.65,
+    "rating": 4.6,
+    "open_hours": "11:00-22:30",
+    "last_order_hour": 22,
+    "min_persons": 1,
+    "max_persons": 12,
+    "suitable_moods": [
+      "stressed",
+      "happy",
+      "social"
+    ],
+    "suitable_periods": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "解压",
+      "口味重",
+      "犒劳自己",
+      "微出汗"
+    ],
+    "menu": [
+      {
+        "name": "麻辣香锅（中辣）",
+        "price": 52,
+        "recommended_for": [
+          "stressed",
+          "happy"
+        ],
+        "desc": "麻辣鲜香，出汗解压"
+      },
+      {
+        "name": "毛血旺",
+        "price": 38,
+        "recommended_for": [
+          "stressed"
+        ],
+        "desc": "重口味解压神器，豆腐血旺嫩滑"
+      },
+      {
+        "name": "干锅花椰菜",
+        "price": 28,
+        "recommended_for": [
+          "normal"
+        ],
+        "desc": "焦香入味，配饭绝了"
+      }
+    ]
+  },
+  {
+    "id": "r007",
+    "name": "素食缘·轻食餐厅",
+    "category": "素食",
+    "price_per_person": 42,
+    "distance_meters": 700,
+    "wait_minutes": 8,
+    "comfort_score": 0.85,
+    "social_score": 0.35,
+    "rating": 4.5,
+    "open_hours": "10:30-21:00",
+    "last_order_hour": 20,
+    "min_persons": 1,
+    "max_persons": 8,
+    "suitable_moods": [
+      "tired",
+      "stressed",
+      "normal"
+    ],
+    "suitable_periods": [
+      "lunch",
+      "dinner",
+      "afternoon"
+    ],
+    "tags": [
+      "健康",
+      "清淡",
+      "安静",
+      "环境好",
+      "减脂"
+    ],
+    "menu": [
+      {
+        "name": "招牌素食拼盘",
+        "price": 42,
+        "recommended_for": [
+          "tired",
+          "stressed"
+        ],
+        "desc": "8种时蔬，清淡养生"
+      },
+      {
+        "name": "素食咖喱饭",
+        "price": 38,
+        "recommended_for": [
+          "normal"
+        ],
+        "desc": "香浓不腻，素食也够味"
+      },
+      {
+        "name": "鲜果沙拉+燕麦奶",
+        "price": 35,
+        "recommended_for": [
+          "tired"
+        ],
+        "desc": "低卡轻盈，适合减脂期"
+      }
+    ]
+  },
+  {
+    "id": "r008",
+    "name": "日式拉面·一兰同款",
+    "category": "日料",
+    "price_per_person": 65,
+    "distance_meters": 800,
+    "wait_minutes": 15,
+    "comfort_score": 0.8,
+    "social_score": 0.45,
+    "rating": 4.7,
+    "open_hours": "11:00-22:00",
+    "last_order_hour": 21,
+    "min_persons": 1,
+    "max_persons": 4,
+    "suitable_moods": [
+      "tired",
+      "romantic",
+      "normal"
+    ],
+    "suitable_periods": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "暖胃",
+      "安静",
+      "独食隔间",
+      "仪式感",
+      "适合一个人"
+    ],
+    "menu": [
+      {
+        "name": "招牌豚骨拉面",
+        "price": 65,
+        "recommended_for": [
+          "tired",
+          "normal"
+        ],
+        "desc": "汤底浓郁，叉烧入口即化"
+      },
+      {
+        "name": "黑蒜油豚骨拉面",
+        "price": 72,
+        "recommended_for": [
+          "romantic"
+        ],
+        "desc": "层次丰富，香气浓郁"
+      },
+      {
+        "name": "拉面+半熟蛋+小食套餐",
+        "price": 85,
+        "recommended_for": [
+          "normal"
+        ],
+        "desc": "完整体验，性价比高"
+      }
+    ]
+  },
+  {
+    "id": "r009",
+    "name": "必胜客·欢乐餐厅",
+    "category": "西餐",
+    "price_per_person": 72,
+    "distance_meters": 500,
+    "wait_minutes": 10,
+    "comfort_score": 0.72,
+    "social_score": 0.82,
+    "rating": 4.3,
+    "open_hours": "10:00-22:00",
+    "last_order_hour": 21,
+    "min_persons": 2,
+    "max_persons": 10,
+    "suitable_moods": [
+      "social",
+      "happy",
+      "romantic"
+    ],
+    "suitable_periods": [
+      "lunch",
+      "dinner",
+      "afternoon"
+    ],
+    "tags": [
+      "朋友聚会",
+      "打卡",
+      "环境好",
+      "适合2-4人"
+    ],
+    "menu": [
+      {
+        "name": "超级至尊披萨（9寸）",
+        "price": 89,
+        "recommended_for": [
+          "social",
+          "happy"
+        ],
+        "desc": "料足量大，4人分享刚好"
+      },
+      {
+        "name": "芝心披萨+无限续杯套餐",
+        "price": 128,
+        "recommended_for": [
+          "social"
+        ],
+        "desc": "欢聚必点，芝心拉丝超满足"
+      },
+      {
+        "name": "意式香草鸡腿饭",
+        "price": 58,
+        "recommended_for": [
+          "romantic"
+        ],
+        "desc": "精致摆盘，约会必选"
+      }
+    ]
+  },
+  {
+    "id": "r010",
+    "name": "茶餐厅·港式风味",
+    "category": "港式",
+    "price_per_person": 48,
+    "distance_meters": 450,
+    "wait_minutes": 12,
+    "comfort_score": 0.75,
+    "social_score": 0.6,
+    "rating": 4.6,
+    "open_hours": "08:00-23:00",
+    "last_order_hour": 22,
+    "min_persons": 1,
+    "max_persons": 8,
+    "suitable_moods": [
+      "normal",
+      "happy",
+      "romantic"
+    ],
+    "suitable_periods": [
+      "breakfast",
+      "lunch",
+      "afternoon",
+      "dinner"
+    ],
+    "tags": [
+      "港式奶茶",
+      "菠萝包",
+      "有情调",
+      "约会或独食均可"
+    ],
+    "menu": [
+      {
+        "name": "丝袜奶茶+菠萝油",
+        "price": 28,
+        "recommended_for": [
+          "normal",
+          "happy"
+        ],
+        "desc": "港式经典组合，下午茶必选"
+      },
+      {
+        "name": "叉烧炒蛋公仔面",
+        "price": 38,
+        "recommended_for": [
+          "tired"
+        ],
+        "desc": "暖心暖胃，港式家常味"
+      },
+      {
+        "name": "冻柠茶+虾饺拼烧卖",
+        "price": 45,
+        "recommended_for": [
+          "romantic",
+          "normal"
+        ],
+        "desc": "精致点心，适合慢慢享用"
+      }
+    ]
+  },
+  {
+    "id": "r011",
+    "name": "外婆家·江浙家常菜",
+    "category": "江浙菜",
+    "price_per_person": 82,
+    "distance_meters": 900,
+    "wait_minutes": 20,
+    "comfort_score": 0.85,
+    "social_score": 0.8,
+    "rating": 4.7,
+    "open_hours": "11:00-21:30",
+    "last_order_hour": 21,
+    "min_persons": 2,
+    "max_persons": 20,
+    "suitable_moods": [
+      "social",
+      "happy",
+      "celebratory"
+    ],
+    "suitable_periods": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "家常感",
+      "聚餐",
+      "口味清淡",
+      "老少皆宜"
+    ],
+    "menu": [
+      {
+        "name": "东坡肉",
+        "price": 68,
+        "recommended_for": [
+          "celebratory",
+          "social"
+        ],
+        "desc": "入口即化，聚餐镇桌菜"
+      },
+      {
+        "name": "龙井虾仁",
+        "price": 88,
+        "recommended_for": [
+          "celebratory"
+        ],
+        "desc": "清鲜淡雅，江浙名菜"
+      },
+      {
+        "name": "外婆红烧肉+米饭套餐",
+        "price": 45,
+        "recommended_for": [
+          "happy",
+          "normal"
+        ],
+        "desc": "家常味道，暖心下饭"
+      }
+    ]
+  },
+  {
+    "id": "r012",
+    "name": "烤鱼坊·江湖烤鱼",
+    "category": "烤鱼",
+    "price_per_person": 88,
+    "distance_meters": 1000,
+    "wait_minutes": 25,
+    "comfort_score": 0.78,
+    "social_score": 0.88,
+    "rating": 4.7,
+    "open_hours": "11:00-22:30",
+    "last_order_hour": 22,
+    "min_persons": 2,
+    "max_persons": 16,
+    "suitable_moods": [
+      "social",
+      "celebratory",
+      "happy"
+    ],
+    "suitable_periods": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "朋友聚餐",
+      "气氛热闹",
+      "解压",
+      "适合庆祝"
+    ],
+    "menu": [
+      {
+        "name": "招牌麻辣烤鱼（2-3人份）",
+        "price": 138,
+        "recommended_for": [
+          "social",
+          "stressed"
+        ],
+        "desc": "现烤现上，辣香扑鼻，配菜丰富"
+      },
+      {
+        "name": "藤椒烤鱼（2-3人份）",
+        "price": 128,
+        "recommended_for": [
+          "social",
+          "happy"
+        ],
+        "desc": "麻而不辣，清爽鲜香"
+      },
+      {
+        "name": "豆豉烤鱼+时蔬拼盘",
+        "price": 158,
+        "recommended_for": [
+          "celebratory"
+        ],
+        "desc": "经典口味，适合宴请"
+      }
+    ]
+  },
+  {
+    "id": "r013",
+    "name": "深夜食堂·居酒屋",
+    "category": "日料",
+    "price_per_person": 105,
+    "distance_meters": 850,
+    "wait_minutes": 5,
+    "comfort_score": 0.9,
+    "social_score": 0.82,
+    "rating": 4.8,
+    "open_hours": "17:00-02:00",
+    "last_order_hour": 1,
+    "min_persons": 1,
+    "max_persons": 12,
+    "suitable_moods": [
+      "celebratory",
+      "stressed",
+      "romantic",
+      "social"
+    ],
+    "suitable_periods": [
+      "dinner",
+      "late_night"
+    ],
+    "tags": [
+      "氛围感",
+      "解压",
+      "犒劳自己",
+      "小酌",
+      "夜晚专属"
+    ],
+    "menu": [
+      {
+        "name": "厚切牛舌+梅酒套餐",
+        "price": 118,
+        "recommended_for": [
+          "celebratory",
+          "romantic"
+        ],
+        "desc": "肉质细嫩，配梅酒微醺刚好"
+      },
+      {
+        "name": "烤串拼盘（10串）",
+        "price": 88,
+        "recommended_for": [
+          "social",
+          "stressed"
+        ],
+        "desc": "边烤边吃，气氛感拉满"
+      },
+      {
+        "name": "鸡皮串+生啤套餐",
+        "price": 68,
+        "recommended_for": [
+          "stressed"
+        ],
+        "desc": "解压必点，香脆过瘾"
+      }
+    ]
+  },
+  {
+    "id": "r014",
+    "name": "海底捞火锅",
+    "category": "火锅",
+    "price_per_person": 145,
+    "distance_meters": 1200,
+    "wait_minutes": 30,
+    "comfort_score": 0.95,
+    "social_score": 0.95,
+    "rating": 4.8,
+    "open_hours": "10:00-05:00",
+    "last_order_hour": 4,
+    "min_persons": 2,
+    "max_persons": 30,
+    "suitable_moods": [
+      "celebratory",
+      "social",
+      "happy"
+    ],
+    "suitable_periods": [
+      "lunch",
+      "dinner",
+      "late_night"
+    ],
+    "tags": [
+      "聚餐首选",
+      "服务顶级",
+      "庆祝",
+      "适合多人",
+      "生日"
+    ],
+    "menu": [
+      {
+        "name": "牛肉拼盘+毛肚套餐",
+        "price": 168,
+        "recommended_for": [
+          "celebratory",
+          "social"
+        ],
+        "desc": "鲜切牛肉+爽脆毛肚，涮火锅必点"
+      },
+      {
+        "name": "番茄+麻辣鸳鸯锅底",
+        "price": 50,
+        "recommended_for": [
+          "social"
+        ],
+        "desc": "照顾所有人口味"
+      },
+      {
+        "name": "手工虾滑+脑花",
+        "price": 98,
+        "recommended_for": [
+          "celebratory"
+        ],
+        "desc": "弹牙鲜甜，火锅精华"
+      }
+    ]
+  },
+  {
+    "id": "r015",
+    "name": "创意融合餐厅·Main Table",
+    "category": "融合菜",
+    "price_per_person": 118,
+    "distance_meters": 1100,
+    "wait_minutes": 20,
+    "comfort_score": 0.95,
+    "social_score": 0.88,
+    "rating": 4.9,
+    "open_hours": "11:30-22:00",
+    "last_order_hour": 21,
+    "min_persons": 1,
+    "max_persons": 20,
+    "suitable_moods": [
+      "celebratory",
+      "romantic",
+      "social"
+    ],
+    "suitable_periods": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "高档",
+      "约会必备",
+      "拍照打卡",
+      "适合庆祝",
+      "仪式感拉满"
+    ],
+    "menu": [
+      {
+        "name": "黑松露牛排（200g）",
+        "price": 198,
+        "recommended_for": [
+          "celebratory",
+          "romantic"
+        ],
+        "desc": "现切现上，配黑松露酱汁，仪式感满分"
+      },
+      {
+        "name": "主厨今日特选套餐",
+        "price": 158,
+        "recommended_for": [
+          "celebratory"
+        ],
+        "desc": "前菜+主菜+甜点，完整体验"
+      },
+      {
+        "name": "香煎鳕鱼+藜麦沙拉",
+        "price": 128,
+        "recommended_for": [
+          "romantic"
+        ],
+        "desc": "清爽不腻，约会首选"
+      }
+    ]
+  },
+  {
+    "id": "r016",
+    "name": "泰式小馆·芒果树",
+    "category": "东南亚",
+    "price_per_person": 58,
+    "distance_meters": 650,
+    "wait_minutes": 10,
+    "comfort_score": 0.78,
+    "social_score": 0.68,
+    "rating": 4.6,
+    "open_hours": "11:00-22:00",
+    "last_order_hour": 21,
+    "min_persons": 1,
+    "max_persons": 10,
+    "suitable_moods": [
+      "happy",
+      "romantic",
+      "normal"
+    ],
+    "suitable_periods": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "酸辣开胃",
+      "换换口味",
+      "小资情调",
+      "约会或朋友"
+    ],
+    "menu": [
+      {
+        "name": "冬阴功海鲜锅",
+        "price": 68,
+        "recommended_for": [
+          "happy",
+          "social"
+        ],
+        "desc": "酸辣鲜香，东南亚灵魂菜"
+      },
+      {
+        "name": "泰式绿咖喱鸡+茉莉香米",
+        "price": 55,
+        "recommended_for": [
+          "romantic",
+          "normal"
+        ],
+        "desc": "椰香浓郁，甜辣平衡"
+      },
+      {
+        "name": "芒果糯米饭",
+        "price": 28,
+        "recommended_for": [
+          "happy",
+          "romantic"
+        ],
+        "desc": "甜蜜收尾，约会必点"
+      }
+    ]
+  },
+  {
+    "id": "r017",
+    "name": "重庆老火锅",
+    "category": "火锅",
+    "price_per_person": 68,
+    "distance_meters": 750,
+    "wait_minutes": 20,
+    "comfort_score": 0.7,
+    "social_score": 0.88,
+    "rating": 4.7,
+    "open_hours": "11:00-00:00",
+    "last_order_hour": 23,
+    "min_persons": 2,
+    "max_persons": 20,
+    "suitable_moods": [
+      "social",
+      "stressed",
+      "happy"
+    ],
+    "suitable_periods": [
+      "lunch",
+      "dinner",
+      "late_night"
+    ],
+    "tags": [
+      "麻辣正宗",
+      "朋友聚餐",
+      "热闹",
+      "解压神器"
+    ],
+    "menu": [
+      {
+        "name": "毛肚+黄喉拼盘",
+        "price": 78,
+        "recommended_for": [
+          "social",
+          "stressed"
+        ],
+        "desc": "老火锅灵魂，脆爽下锅15秒"
+      },
+      {
+        "name": "牛油红汤锅底",
+        "price": 38,
+        "recommended_for": [
+          "social"
+        ],
+        "desc": "正宗重庆味，够辣够香"
+      },
+      {
+        "name": "鸭血+脑花+豆腐套餐",
+        "price": 58,
+        "recommended_for": [
+          "stressed"
+        ],
+        "desc": "重口解压，吃完出一身汗"
+      }
+    ]
+  },
+  {
+    "id": "r018",
+    "name": "粤式早茶·全天供应",
+    "category": "粤菜",
+    "price_per_person": 55,
+    "distance_meters": 480,
+    "wait_minutes": 12,
+    "comfort_score": 0.8,
+    "social_score": 0.72,
+    "rating": 4.6,
+    "open_hours": "07:00-21:30",
+    "last_order_hour": 21,
+    "min_persons": 1,
+    "max_persons": 20,
+    "suitable_moods": [
+      "social",
+      "happy",
+      "normal"
+    ],
+    "suitable_periods": [
+      "breakfast",
+      "lunch",
+      "afternoon",
+      "dinner"
+    ],
+    "tags": [
+      "虾饺烧麦",
+      "家人聚餐",
+      "温馨",
+      "老少皆宜"
+    ],
+    "menu": [
+      {
+        "name": "晶莹虾饺皇（3个）",
+        "price": 28,
+        "recommended_for": [
+          "social",
+          "happy"
+        ],
+        "desc": "皮薄透亮，虾肉饱满弹牙"
+      },
+      {
+        "name": "叉烧包+奶黄包套餐",
+        "price": 22,
+        "recommended_for": [
+          "normal"
+        ],
+        "desc": "经典港式，咸甜双拼"
+      },
+      {
+        "name": "肠粉+皮蛋瘦肉粥套餐",
+        "price": 35,
+        "recommended_for": [
+          "tired",
+          "normal"
+        ],
+        "desc": "早茶标配，顺滑暖胃"
+      }
+    ]
+  },
+  {
+    "id": "r019",
+    "name": "健康轻食·Color沙拉",
+    "category": "轻食",
+    "price_per_person": 45,
+    "distance_meters": 380,
+    "wait_minutes": 6,
+    "comfort_score": 0.72,
+    "social_score": 0.45,
+    "rating": 4.4,
+    "open_hours": "09:00-21:00",
+    "last_order_hour": 20,
+    "min_persons": 1,
+    "max_persons": 6,
+    "suitable_moods": [
+      "normal",
+      "stressed",
+      "happy"
+    ],
+    "suitable_periods": [
+      "breakfast",
+      "lunch",
+      "afternoon"
+    ],
+    "tags": [
+      "低卡",
+      "健康",
+      "减脂",
+      "快速",
+      "打卡"
+    ],
+    "menu": [
+      {
+        "name": "鸡胸肉藜麦沙拉",
+        "price": 45,
+        "recommended_for": [
+          "stressed",
+          "normal"
+        ],
+        "desc": "高蛋白低脂，健身人最爱"
+      },
+      {
+        "name": "牛油果三文鱼碗",
+        "price": 55,
+        "recommended_for": [
+          "happy",
+          "romantic"
+        ],
+        "desc": "颜值爆表，营养均衡"
+      },
+      {
+        "name": "莓果燕麦碗+冷萃咖啡",
+        "price": 48,
+        "recommended_for": [
+          "normal"
+        ],
+        "desc": "轻盈早午餐，元气满满"
+      }
+    ]
+  },
+  {
+    "id": "r020",
+    "name": "韩式烤肉·首尔小院",
+    "category": "韩餐",
+    "price_per_person": 95,
+    "distance_meters": 950,
+    "wait_minutes": 18,
+    "comfort_score": 0.8,
+    "social_score": 0.9,
+    "rating": 4.7,
+    "open_hours": "11:30-23:00",
+    "last_order_hour": 22,
+    "min_persons": 2,
+    "max_persons": 16,
+    "suitable_moods": [
+      "social",
+      "celebratory",
+      "happy"
+    ],
+    "suitable_periods": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "自烤肉",
+      "朋友聚餐",
+      "庆祝",
+      "热闹",
+      "适合2-6人"
+    ],
+    "menu": [
+      {
+        "name": "五花肉+牛肉双拼套餐",
+        "price": 128,
+        "recommended_for": [
+          "social",
+          "celebratory"
+        ],
+        "desc": "自己动手烤，边烤边聊气氛好"
+      },
+      {
+        "name": "韩式泡菜锅+烤肉套餐",
+        "price": 158,
+        "recommended_for": [
+          "social"
+        ],
+        "desc": "锅+烤肉双享，人均超值"
+      },
+      {
+        "name": "安格斯牛肩肉",
+        "price": 88,
+        "recommended_for": [
+          "celebratory"
+        ],
+        "desc": "高端部位，庆祝必点"
+      }
+    ]
+  },
+  {
+    "id": "r021",
+    "name": "绿茶·萧山宝龙店",
+    "category": "江浙菜",
+    "price_per_person": 55,
+    "distance_meters": 1200,
+    "rating": 4.4,
+    "wait_minutes": 30,
+    "open_hours": "10:30-22:00",
+    "last_order_hour": 21,
+    "min_persons": 2,
+    "max_persons": 10,
+    "comfort_score": 0.65,
+    "social_score": 0.7,
+    "suitable_moods": [
+      "happy",
+      "social",
+      "normal"
+    ],
+    "suitable_periods": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "性价比",
+      "网红"
+    ],
+    "menu": [
+      {
+        "name": "面包诱惑",
+        "price": 28,
+        "desc": "招牌冰淇淋面包",
+        "spice": false,
+        "tags": [
+          "招牌",
+          "甜"
+        ]
+      },
+      {
+        "name": "绿茶饼",
+        "price": 18,
+        "desc": "清香酥脆",
+        "spice": false,
+        "tags": [
+          "甜"
+        ]
+      },
+      {
+        "name": "酱鸭",
+        "price": 38,
+        "desc": "下饭神器",
+        "spice": false,
+        "tags": []
+      }
+    ]
+  },
+  {
+    "id": "r022",
+    "name": "海底捞·萧山万达店",
+    "category": "火锅",
+    "price_per_person": 145,
+    "distance_meters": 1800,
+    "rating": 4.8,
+    "wait_minutes": 60,
+    "open_hours": "10:00-04:00",
+    "last_order_hour": 3,
+    "min_persons": 2,
+    "max_persons": 20,
+    "comfort_score": 0.85,
+    "social_score": 0.9,
+    "suitable_moods": [
+      "happy",
+      "social",
+      "celebratory"
+    ],
+    "suitable_periods": [
+      "lunch",
+      "dinner",
+      "late_night"
+    ],
+    "tags": [
+      "服务好",
+      "团建",
+      "热闹",
+      "夜场"
+    ],
+    "menu": [
+      {
+        "name": "番茄锅 + 鸳鸯锅",
+        "price": 58,
+        "desc": "经典必选",
+        "spice": true,
+        "tags": [
+          "招牌"
+        ]
+      },
+      {
+        "name": "肥牛",
+        "price": 68,
+        "desc": "招牌涮品",
+        "spice": false,
+        "tags": [
+          "招牌"
+        ]
+      },
+      {
+        "name": "捞派毛肚",
+        "price": 48,
+        "desc": "脆爽必点",
+        "spice": false,
+        "tags": []
+      }
+    ]
+  },
+  {
+    "id": "r023",
+    "name": "巴奴毛肚火锅",
+    "category": "火锅",
+    "price_per_person": 138,
+    "distance_meters": 2200,
+    "rating": 4.7,
+    "wait_minutes": 45,
+    "open_hours": "11:00-23:00",
+    "last_order_hour": 22,
+    "min_persons": 2,
+    "max_persons": 12,
+    "comfort_score": 0.8,
+    "social_score": 0.85,
+    "suitable_moods": [
+      "happy",
+      "social"
+    ],
+    "suitable_periods": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "毛肚专家",
+      "辣"
+    ],
+    "menu": [
+      {
+        "name": "招牌毛肚",
+        "price": 88,
+        "desc": "12 秒涮即食",
+        "spice": false,
+        "tags": [
+          "招牌"
+        ]
+      },
+      {
+        "name": "井水豆芽",
+        "price": 18,
+        "desc": "脆爽配菜",
+        "spice": false,
+        "tags": []
+      },
+      {
+        "name": "天然茶饮",
+        "price": 28,
+        "desc": "解辣神器",
+        "spice": false,
+        "tags": []
+      }
+    ]
+  },
+  {
+    "id": "r024",
+    "name": "胖哥俩肉蟹煲",
+    "category": "融合菜",
+    "price_per_person": 88,
+    "distance_meters": 1100,
+    "rating": 4.5,
+    "wait_minutes": 35,
+    "open_hours": "11:00-23:00",
+    "last_order_hour": 22,
+    "min_persons": 2,
+    "max_persons": 10,
+    "comfort_score": 0.7,
+    "social_score": 0.8,
+    "suitable_moods": [
+      "happy",
+      "social",
+      "celebratory"
+    ],
+    "suitable_periods": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "招牌蟹煲",
+      "下饭"
+    ],
+    "menu": [
+      {
+        "name": "招牌肉蟹煲",
+        "price": 98,
+        "desc": "蟹肉鲜美",
+        "spice": true,
+        "tags": [
+          "招牌"
+        ]
+      },
+      {
+        "name": "牛蛙煲",
+        "price": 88,
+        "desc": "Q 弹入味",
+        "spice": true,
+        "tags": []
+      }
+    ]
+  },
+  {
+    "id": "r025",
+    "name": "Pizza Marzano·披萨吧",
+    "category": "西餐",
+    "price_per_person": 128,
+    "distance_meters": 1900,
+    "rating": 4.6,
+    "wait_minutes": 15,
+    "open_hours": "11:00-22:00",
+    "last_order_hour": 21,
+    "min_persons": 1,
+    "max_persons": 6,
+    "comfort_score": 0.85,
+    "social_score": 0.6,
+    "suitable_moods": [
+      "romantic",
+      "happy",
+      "celebratory"
+    ],
+    "suitable_periods": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "约会",
+      "ins风",
+      "意大利"
+    ],
+    "menu": [
+      {
+        "name": "玛格丽塔披萨",
+        "price": 88,
+        "desc": "意式经典",
+        "spice": false,
+        "tags": [
+          "招牌"
+        ]
+      },
+      {
+        "name": "明虾意面",
+        "price": 78,
+        "desc": "新鲜虾仁",
+        "spice": false,
+        "tags": []
+      }
+    ]
+  },
+  {
+    "id": "r026",
+    "name": "和府捞面·萧山店",
+    "category": "面食",
+    "price_per_person": 45,
+    "distance_meters": 600,
+    "rating": 4.4,
+    "wait_minutes": 10,
+    "open_hours": "10:00-22:00",
+    "last_order_hour": 21,
+    "min_persons": 1,
+    "max_persons": 4,
+    "comfort_score": 0.7,
+    "social_score": 0.3,
+    "suitable_moods": [
+      "tired",
+      "normal"
+    ],
+    "suitable_periods": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "快速",
+      "独食友好",
+      "暖胃"
+    ],
+    "menu": [
+      {
+        "name": "草本汤面·虾仁青菜",
+        "price": 42,
+        "desc": "汤鲜味浓",
+        "spice": false,
+        "tags": [
+          "招牌"
+        ]
+      },
+      {
+        "name": "黑椒牛肉面",
+        "price": 48,
+        "desc": "黑椒香浓",
+        "spice": false,
+        "tags": []
+      }
+    ]
+  },
+  {
+    "id": "r027",
+    "name": "好福记·杭帮菜",
+    "category": "江浙菜",
+    "price_per_person": 78,
+    "distance_meters": 900,
+    "rating": 4.5,
+    "wait_minutes": 20,
+    "open_hours": "11:00-21:30",
+    "last_order_hour": 20,
+    "min_persons": 2,
+    "max_persons": 12,
+    "comfort_score": 0.75,
+    "social_score": 0.65,
+    "suitable_moods": [
+      "happy",
+      "celebratory",
+      "normal"
+    ],
+    "suitable_periods": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "家常",
+      "下饭"
+    ],
+    "menu": [
+      {
+        "name": "东坡肉",
+        "price": 48,
+        "desc": "酥烂入味",
+        "spice": false,
+        "tags": [
+          "招牌"
+        ]
+      },
+      {
+        "name": "龙井虾仁",
+        "price": 88,
+        "desc": "招牌清淡",
+        "spice": false,
+        "tags": [
+          "招牌"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r028",
+    "name": "九毛九·餐厅",
+    "category": "面食",
+    "price_per_person": 65,
+    "distance_meters": 1400,
+    "rating": 4.4,
+    "wait_minutes": 25,
+    "open_hours": "10:30-22:00",
+    "last_order_hour": 21,
+    "min_persons": 1,
+    "max_persons": 8,
+    "comfort_score": 0.7,
+    "social_score": 0.55,
+    "suitable_moods": [
+      "happy",
+      "normal",
+      "social"
+    ],
+    "suitable_periods": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "西北面食",
+      "性价比"
+    ],
+    "menu": [
+      {
+        "name": "牛肉面",
+        "price": 38,
+        "desc": "招牌大碗",
+        "spice": true,
+        "tags": [
+          "招牌"
+        ]
+      },
+      {
+        "name": "羊肉串",
+        "price": 8,
+        "desc": "新疆风味",
+        "spice": true,
+        "tags": []
+      }
+    ]
+  },
+  {
+    "id": "r029",
+    "name": "费大厨辣椒炒肉",
+    "category": "湘菜",
+    "price_per_person": 75,
+    "distance_meters": 1300,
+    "rating": 4.6,
+    "wait_minutes": 30,
+    "open_hours": "11:00-22:00",
+    "last_order_hour": 21,
+    "min_persons": 2,
+    "max_persons": 8,
+    "comfort_score": 0.7,
+    "social_score": 0.7,
+    "suitable_moods": [
+      "happy",
+      "social",
+      "stressed"
+    ],
+    "suitable_periods": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "辣",
+      "下饭"
+    ],
+    "menu": [
+      {
+        "name": "招牌辣椒炒肉",
+        "price": 48,
+        "desc": "湖南本地辣",
+        "spice": true,
+        "tags": [
+          "招牌"
+        ]
+      },
+      {
+        "name": "剁椒鱼头",
+        "price": 78,
+        "desc": "鱼头巨大",
+        "spice": true,
+        "tags": [
+          "招牌"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r030",
+    "name": "南京大牌档",
+    "category": "江浙菜",
+    "price_per_person": 88,
+    "distance_meters": 1700,
+    "rating": 4.5,
+    "wait_minutes": 35,
+    "open_hours": "10:30-22:00",
+    "last_order_hour": 21,
+    "min_persons": 2,
+    "max_persons": 10,
+    "comfort_score": 0.75,
+    "social_score": 0.75,
+    "suitable_moods": [
+      "celebratory",
+      "social",
+      "normal"
+    ],
+    "suitable_periods": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "怀旧",
+      "团聚",
+      "氛围"
+    ],
+    "menu": [
+      {
+        "name": "盐水鸭",
+        "price": 58,
+        "desc": "南京名菜",
+        "spice": false,
+        "tags": [
+          "招牌"
+        ]
+      },
+      {
+        "name": "狮子头",
+        "price": 38,
+        "desc": "肥而不腻",
+        "spice": false,
+        "tags": []
+      }
+    ]
+  },
+  {
+    "id": "r031",
+    "name": "深夜食堂·居酒屋",
+    "category": "日料",
+    "price_per_person": 158,
+    "distance_meters": 1500,
+    "rating": 4.7,
+    "wait_minutes": 20,
+    "open_hours": "17:00-02:00",
+    "last_order_hour": 1,
+    "min_persons": 2,
+    "max_persons": 8,
+    "comfort_score": 0.85,
+    "social_score": 0.7,
+    "suitable_moods": [
+      "romantic",
+      "happy",
+      "stressed"
+    ],
+    "suitable_periods": [
+      "dinner",
+      "late_night"
+    ],
+    "tags": [
+      "夜场",
+      "情调",
+      "小酌"
+    ],
+    "menu": [
+      {
+        "name": "烤串拼盘（10串）",
+        "price": 88,
+        "desc": "烤鸡腿肉、牛舌、明太子鸡软骨等",
+        "spice": false,
+        "tags": [
+          "招牌"
+        ]
+      },
+      {
+        "name": "煮味噌汤",
+        "price": 18,
+        "desc": "暖胃",
+        "spice": false,
+        "tags": []
+      }
+    ]
+  },
+  {
+    "id": "r032",
+    "name": "蜀大侠火锅",
+    "category": "川菜",
+    "price_per_person": 118,
+    "distance_meters": 2100,
+    "rating": 4.7,
+    "wait_minutes": 50,
+    "open_hours": "11:00-02:00",
+    "last_order_hour": 1,
+    "min_persons": 2,
+    "max_persons": 12,
+    "comfort_score": 0.75,
+    "social_score": 0.9,
+    "suitable_moods": [
+      "happy",
+      "social",
+      "celebratory"
+    ],
+    "suitable_periods": [
+      "lunch",
+      "dinner",
+      "late_night"
+    ],
+    "tags": [
+      "辣",
+      "夜场",
+      "热闹"
+    ],
+    "menu": [
+      {
+        "name": "招牌九宫格锅底",
+        "price": 78,
+        "desc": "重庆地道",
+        "spice": true,
+        "tags": [
+          "招牌"
+        ]
+      },
+      {
+        "name": "嫩牛肉",
+        "price": 48,
+        "desc": "现切现涮",
+        "spice": false,
+        "tags": []
+      }
+    ]
+  },
+  {
+    "id": "r033",
+    "name": "茶颜悦色·甜品店",
+    "category": "甜品",
+    "price_per_person": 22,
+    "distance_meters": 700,
+    "rating": 4.6,
+    "wait_minutes": 15,
+    "open_hours": "10:00-22:00",
+    "last_order_hour": 21,
+    "min_persons": 1,
+    "max_persons": 4,
+    "comfort_score": 0.6,
+    "social_score": 0.4,
+    "suitable_moods": [
+      "happy",
+      "romantic",
+      "normal"
+    ],
+    "suitable_periods": [
+      "afternoon",
+      "evening"
+    ],
+    "tags": [
+      "网红",
+      "甜",
+      "拍照"
+    ],
+    "menu": [
+      {
+        "name": "幽兰拿铁",
+        "price": 16,
+        "desc": "招牌奶茶",
+        "spice": false,
+        "tags": [
+          "招牌"
+        ]
+      },
+      {
+        "name": "声声乌龙",
+        "price": 16,
+        "desc": "茶香浓郁",
+        "spice": false,
+        "tags": []
+      }
+    ]
+  },
+  {
+    "id": "r034",
+    "name": "麦当劳 24h",
+    "category": "快餐",
+    "price_per_person": 38,
+    "distance_meters": 300,
+    "rating": 4.2,
+    "wait_minutes": 5,
+    "open_hours": "00:00-23:59",
+    "last_order_hour": 23,
+    "min_persons": 1,
+    "max_persons": 4,
+    "comfort_score": 0.5,
+    "social_score": 0.3,
+    "suitable_moods": [
+      "tired",
+      "normal",
+      "in_hurry"
+    ],
+    "suitable_periods": [
+      "any"
+    ],
+    "tags": [
+      "24小时",
+      "快",
+      "便宜"
+    ],
+    "menu": [
+      {
+        "name": "巨无霸套餐",
+        "price": 38,
+        "desc": "经典套餐",
+        "spice": false,
+        "tags": [
+          "招牌"
+        ]
+      },
+      {
+        "name": "麦辣鸡腿堡",
+        "price": 32,
+        "desc": "辣味",
+        "spice": true,
+        "tags": []
+      }
+    ]
+  }
+]
